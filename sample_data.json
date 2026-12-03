@@ -1,0 +1,8 @@
+[
+  {"sku": " a-100 ", "name": " laptop stand ", "category": "office", "qty": "25", "price": "34.50"},
+  {"sku": "b-200", "name": "usb-c cable", "category": " accessories", "qty": "4", "price": "7.99"},
+  {"sku": "c-300", "name": "MONITOR 27", "category": "electronics", "qty": "8", "price": "249.00"},
+  {"sku": "d-400", "name": "desk lamp", "category": "office", "qty": "0", "price": "19.90"},
+  {"sku": "e-500", "name": "wireless mouse", "category": "accessories", "qty": "60", "price": "15.25"},
+  {"sku": "f-600", "name": "mechanical keyboard", "category": "accessories", "qty": "3", "price": "89.00"}
+]
